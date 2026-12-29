@@ -1,0 +1,8 @@
+name: FloatingChess
+version: 3.1.0
+main: com.chessmod.ChessPlugin
+api-version: '1.21.11'
+commands:
+  chess:
+    description: Floating chess
+    usage: /chess ai easy|medium|hard, challenge NAME, accept, decline, view, hint, resign, rating

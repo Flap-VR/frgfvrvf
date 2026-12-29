@@ -1,0 +1,18 @@
+plugins { id 'java' }
+version = '3.1.0'
+repositories {
+    mavenCentral()
+    maven { url = 'https://repo.papermc.io/repository/maven-public/' }
+}
+dependencies { compileOnly 'io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT' }
+java { toolchain.languageVersion.set(JavaLanguageVersion.of(21)) }
+// the rules and settings are shared with the Fabric mod
+sourceSets {
+    main {
+        java {
+            srcDir '../src/main/java'
+            include 'com/chessmod/Chess.java', 'com/chessmod/Style.java',
+                    'com/chessmod/ChessPlugin.java', 'com/chessmod/PaperGame.java'
+        }
+    }
+}

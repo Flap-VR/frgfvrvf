@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "chessmod",
+  "version": "${version}",
+  "name": "Floating Chess",
+  "description": "Play chess on a floating wavy board against players or Steve.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.chessmod.ChessMod"],
+    "client": ["com.chessmod.ChessClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
